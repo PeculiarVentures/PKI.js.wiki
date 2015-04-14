@@ -1,5 +1,3 @@
-# Working with CMS EnvelopedData
-
 Working with with CMS Enveloped Data in PKIjs is done with the  **org.pkijs.simpl.CMS_ENVELOPED_DATA** object. Utilizing this object you can encode/encrypt a new CMS Enveloped Data message, decode/decrypt an existing one or add recipients to it. Additionally to make it easier for web developers to work with these messages it is also possible to translate the message to JSON.
 
 ## Encrypting
